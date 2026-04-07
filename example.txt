@@ -1,1 +1,3 @@
 This is my Git file 
+
+Now, content is added in new-feature branch.
